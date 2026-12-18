@@ -6,7 +6,7 @@
 
 ## 1. Démarrage rapide
 
-1. Ouvrez le fichier HTML **`mat_riauxcost_bom_ui_stable_import_pdf-v9.html`** dans votre navigateur (Chrome, Edge, Firefox, Safari).
+1. Ouvrez le fichier HTML **`Calculateur de materiaux.html`** dans votre navigateur (Chrome, Edge, Firefox, Safari).
 2. Aucune installation ni connexion serveur n'est nécessaire : toutes vos données (catalogue, liste de débit, paramètres et paliers bois brut) sont **sauvegardées automatiquement** dans le navigateur (`localStorage`).
 
 ---
